@@ -1,0 +1,16 @@
+
+import express from 'express'
+
+import { createPurchase, getPurchases, getPurchaseById, updatePurchase, deletePurchase } from '../controllers/purchaseController.js'
+
+
+const router = express.Router();
+
+
+router.post('/', createPurchase)
+router.get('/', getPurchases)
+router.get('/:id', getPurchaseById)
+router.put('/:id', updatePurchase)
+router.delete('/', deletePurchase)
+
+export default router;
